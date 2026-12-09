@@ -1,0 +1,1 @@
+apptId|patientId|doctorId|dateTime|status

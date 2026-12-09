@@ -1,0 +1,3 @@
+AssetID|AssetName|Type|Status
+AS001|Demo Consultation Room|CONSULTATION ROOM|AVAILABLE
+AS002|Demo Laboratory|LAB|AVAILABLE

@@ -1,0 +1,1 @@
+recordId|patientId|doctorId|date|diagnosis|temperature|heartRate

@@ -1,0 +1,2 @@
+InsuranceID|ProviderName|CoveragePercent|Status
+IN001|Demo Insurance|50|ACCEPTED

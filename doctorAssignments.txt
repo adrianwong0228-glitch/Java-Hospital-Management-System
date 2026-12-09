@@ -1,0 +1,2 @@
+AssignmentID|DoctorID|MedicalManagerID
+DA001|U003|U002

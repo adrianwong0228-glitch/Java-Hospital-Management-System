@@ -1,0 +1,2 @@
+departmentId|departmentName|specialization
+D001|General Medicine|General healthcare

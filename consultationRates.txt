@@ -1,0 +1,2 @@
+RateID|ConsultationType|Rate
+RT01|General Consultation|50

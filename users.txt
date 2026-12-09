@@ -1,0 +1,5 @@
+UserID|Name|ICNumber|PhoneNumber|Username|Password|Role
+U001|Demo Admin|000000000001|0000000000|demo_admin|DemoOnly123|ADMIN
+U002|Demo Manager|000000000002|0000000000|demo_manager|DemoOnly123|MEDICAL_MANAGER
+U003|Demo Doctor|000000000003|0000000000|demo_doctor|DemoOnly123|DOCTOR
+U004|Demo Patient|000000000004|0000000000|demo_patient|DemoOnly123|PATIENT
