@@ -18,7 +18,6 @@ A Java-based desktop application developed as a university group project to stre
 - Patient Feedback Management
 
 ## Technologies Used
-
 - Java
 - Java Swing
 - Object-Oriented Programming (OOP)
