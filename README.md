@@ -2,7 +2,7 @@
 
 ### Requirements
 
-- Java Development Kit (JDK)
+- Java Development Kit (JDK 21)
 - Apache NetBeans IDE
 
 ### How to Run
@@ -29,5 +29,6 @@ This system is not intended for real-world healthcare operations.
 
 ## Project Status
 
-Source code and demo data are available.
-Runtime testing is pending.
+- Successfully built using Java 21 and Apache Ant.
+- Login functionality tested for all four user roles.
+- Demo data included for academic demonstration.
