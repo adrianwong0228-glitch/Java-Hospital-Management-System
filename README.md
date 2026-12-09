@@ -1,48 +1,33 @@
-# Hospital Management System
+## Getting Started
 
-## Project Overview
+### Requirements
 
-A Java-based desktop application developed as a university group project to streamline hospital operations and patient management.
+- Java Development Kit (JDK)
+- Apache NetBeans IDE
 
-## Key Features
+### How to Run
 
-- Role-Based User Access
-- Patient Management
-- Appointment Booking and Cancellation
-- Doctor Scheduling and Assignment
-- Medical Record Management
-- Prescription Management
-- Billing and Insurance Management
-- Laboratory Request Management
-- Hospital Asset Management
-- Patient Feedback Management
+1. Download or clone this repository.
+2. Open the project in Apache NetBeans.
+3. Build and run the project.
+4. Log in using a demo account.
 
-## Technologies Used
-- Java
-- Java Swing
-- Object-Oriented Programming (OOP)
-- Apache NetBeans
-- Apache Ant
-- File Handling
+## Demo Accounts
 
-## Project Structure
+| Role | Username | Password |
+|---|---|---|
+| Admin | demo_admin | DemoOnly123 |
+| Doctor | demo_doctor | DemoOnly123 |
+| Patient | demo_patient | DemoOnly123 |
+| Medical Manager | demo_manager | DemoOnly123 |
 
-- `src/` - Java source code and GUI forms
-- `nbproject/` - NetBeans project configuration
-- `build.xml` - Project build configuration
+## Disclaimer
 
-## Learning Outcomes
-
-- Applied object-oriented programming principles
-- Developed graphical user interfaces
-- Implemented file-based data management
-- Improved problem-solving and debugging skills
-- Collaborated in a team-based software development project
-
-## Project Type
-
-University Academic Group Project
+This project was developed for academic purposes.
+All sample data is fictional and intended for demonstration only.
+This system is not intended for real-world healthcare operations.
 
 ## Project Status
 
-Source code uploaded. Sample data and setup instructions are pending.
+Source code and demo data are available.
+Runtime testing is pending.
